@@ -1,0 +1,16 @@
+[package]
+name = "enigma-aead"
+version = "0.1.0"
+edition = "2021"
+authors = ["Sébastien TOUILLEUX (Gladius33)"]
+license = "MIT"
+description = "AEAD + framing + nonce transport layer for Enigma secure messaging"
+
+[dependencies]
+thiserror = "1.0"
+zeroize = { version = "1.7", features = ["zeroize_derive"] }
+rand = "0.8"
+chacha20poly1305 = "0.10"
+
+[dev-dependencies]
+hex = "0.4"
